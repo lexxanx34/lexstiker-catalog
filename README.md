@@ -81,13 +81,34 @@ kiriman), dan takedown cepat di bawah. Pack yang sudah didownload
 pengguna tidak bisa ditarik dari HP mereka, tapi berhenti tampil
 untuk download baru.
 
-Takedown (pemilik, dari dashboard Supabase): **Table Editor →
-submissions**, cari baris pack-nya (nama/kreator/id dari laporan),
-ubah `status` jadi `rejected`, simpan. Pack langsung hilang dari
-Jelajahi pada muatan berikutnya (aplikasi juga menyembunyikan
-`rejected` walau server mengembalikannya). File ZIP-nya boleh dihapus
-dari **Storage → submissions** sekalian. Untuk pack pilihan GitHub:
-hapus entri `catalog.json` + `packs/` + `previews/` lalu push.
+Takedown (pemilik, sejak v0.1.23 langsung dari aplikasi):
+**Profil → Admin pemilik** → login email+password akun admin →
+daftar kiriman terbaru + statistik (total/tampil/dihapus/upload
+hari ini, diperbarui otomatis tiap 30 detik selama halaman admin
+terbuka) → **Hapus dari katalog** pada pack bermasalah (status
+jadi `rejected`, pack langsung hilang dari Beranda/Jelajahi semua
+pengguna pada muatan berikutnya; **Tampilkan lagi** mengembalikannya
+jadi `approved`). Pack yang sudah didownload orang tidak bisa
+ditarik dari HP mereka. Cara lama dari dashboard tetap bisa:
+**Table Editor → submissions**, ubah `status` jadi `rejected`.
+File ZIP-nya boleh dihapus dari **Storage → submissions** sekalian.
+Untuk pack pilihan GitHub (mis. gusnaa): hapus entri `catalog.json`
++ `packs/` + `previews/` lalu push — itu diatur lewat Kira lex,
+bukan dari menu admin aplikasi.
+
+Setup admin sekali jalan (pemilik): (1) Supabase Dashboard →
+**Authentication → Users → Add user**, buat akun email+password
+admin sendiri (password jangan dibagikan ke siapa pun, termasuk
+lewat chat); (2) buka `tools/supabase_admin.sql`, ganti
+`GANTI_DENGAN_EMAIL_ADMIN_KAMU` dengan email admin itu, jalankan di
+**SQL Editor → Run** — file itu sekaligus berisi SQL auto-terbit
+baca publik bila belum pernah dijalankan; (3) di aplikasi
+**Profil → Admin pemilik**, login dengan email+password yang sama.
+Keamanan: tidak ada secret/service key di aplikasi; RLS hanya
+mengizinkan user login beremail admin membaca semua kiriman
+(termasuk `rejected`), mengubah status, dan menghapus file bucket
+`submissions`. Anon tetap insert `pending` + baca
+`pending`/`approved`, tanpa update/delete.
 
 Batas gratis Supabase: storage 1 GB untuk ZIP kiriman (hapus file
 pack rejected/sampah berkala), egress 5 GB/bulan, dan proyek gratis
