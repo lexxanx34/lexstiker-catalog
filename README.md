@@ -110,6 +110,32 @@ mengizinkan user login beremail admin membaca semua kiriman
 `submissions`. Anon tetap insert `pending` + baca
 `pending`/`approved`, tanpa update/delete.
 
+Login pengguna (opsional, sejak v0.1.24): di **Profil → Masuk /
+Daftar** pengguna bisa masuk pakai **email+password** (daftar,
+masuk, lupa password lewat email) atau **Google**. Tanpa login semua
+fitur tetap bisa dipakai (tamu) — login hanya menyinkronkan favorit
+pack, kreator diikuti, dan nama kreator ke akun (tabel `user_data`,
+RLS hanya pemiliknya yang bisa baca/tulis barisnya sendiri), supaya
+bisa dipulihkan di HP lain. Data lokal tamu digabung saat pertama
+login, tidak ada yang hilang. Upload pack saat login: nama kreator
+form terisi dari akun. Akun pengguna biasa tidak mendapat hak
+admin; mode admin tetap khusus email admin di atas.
+
+Setup login sekali jalan (pemilik): (1) jalankan
+`tools/supabase_login.sql` di **SQL Editor → Run** (membuat tabel
+`user_data` + RLS-nya; sebelum ini login tetap jalan, sinkronnya
+saja yang menampilkan pesan belum diaktifkan); (2) aktifkan Google:
+Google Cloud Console → **APIs & Services → Credentials → Create
+OAuth client ID → Web application**, Authorized redirect URI isi
+persis `https://bkdibgstyvilvaascwee.supabase.co/auth/v1/callback`,
+salin Client ID + Client Secret; Supabase Dashboard →
+**Authentication → Providers → Google**, aktifkan dan tempel Client
+ID + Secret di situ saja (secret jangan dikirim lewat chat, jangan
+ditaruh di aplikasi); lalu **Authentication → URL Configuration**,
+tambahkan Redirect URL persis `lexstiker://login-callback`. Sebelum
+Google diaktifkan, tombol Google menampilkan pesan jelas dan login
+email tetap bisa dipakai.
+
 Batas gratis Supabase: storage 1 GB untuk ZIP kiriman (hapus file
 pack rejected/sampah berkala), egress 5 GB/bulan, dan proyek gratis
 bisa **pause bila sekitar seminggu tanpa aktivitas** — buka
