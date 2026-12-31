@@ -97,6 +97,19 @@ GitHub tetap tampil dan upload gagal dengan pesan coba lagi/email
 cadangan. Trending/favorit/jumlah download tahap berikutnya bila
 pengguna dan kiriman sudah ramai.
 
+## Pack kreator dengan izin tertulis
+
+- **KATA MARAH 2026** (`kata-marah-2026`, kategori Meme, 9 stiker
+  diam tanpa suara) karya kreator **gusnaa**. Izin tertulis didapat
+  pemilik via WhatsApp pada 2027-01-01: kreator mengizinkan pack-nya
+  (termasuk pack lain miliknya, ditambah bertahap hanya bila dipilih
+  pemilik) tampil di katalog LexStiker asal memakai
+  watermark/kredit kreator untuk hak cipta, dengan nama watermark
+  sesuai nama Sticker.ly-nya, "gusnaa". Watermark "gusnaa" ditempel
+  kecil terbaca di pojok kanan bawah tiap stiker; entri katalog dan
+  `pack.json` mencantumkan `creator: "gusnaa"`. Bila kreator berubah
+  pikiran, pack dihapus dari katalog (takedown pack pilihan di atas).
+
 ## Cara update katalog
 
 1. Pack awal: jalankan `python3 tools/generate_catalog.py`

@@ -163,6 +163,40 @@
         "previews/bergerak-violet/suara_03.opus.b64",
         "previews/bergerak-violet/suara_04.opus.b64"
       ]
+    },
+    {
+      "id": "kata-marah-2026",
+      "name": "KATA MARAH 2026",
+      "creator": "gusnaa",
+      "category": "Meme",
+      "description": "Pack meme teks ngambek karya gusnaa, ditampilkan dengan izin kreatornya dan watermark gusnaa di tiap stiker. Pack diam, tanpa suara.",
+      "animated": false,
+      "stickerCount": 9,
+      "soundCount": 0,
+      "sizeBytes": 135955,
+      "zip": "packs/kata-marah-2026.zip.b64",
+      "previews": [
+        "previews/kata-marah-2026/stiker_01.webp.b64",
+        "previews/kata-marah-2026/stiker_02.webp.b64",
+        "previews/kata-marah-2026/stiker_03.webp.b64",
+        "previews/kata-marah-2026/stiker_04.webp.b64",
+        "previews/kata-marah-2026/stiker_05.webp.b64",
+        "previews/kata-marah-2026/stiker_06.webp.b64",
+        "previews/kata-marah-2026/stiker_07.webp.b64",
+        "previews/kata-marah-2026/stiker_08.webp.b64",
+        "previews/kata-marah-2026/stiker_09.webp.b64"
+      ],
+      "previewSounds": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
     }
   ]
 }
