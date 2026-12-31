@@ -38,18 +38,28 @@ ukuran teks ±33% lebih besar dari binary-nya.
 Katalog ini tumbuh dari pack buatan orang asli, bukan pack AI. Di
 aplikasi: buka pack → **Kelola pack → Bagikan ke katalog** → isi nama
 kreator + kategori (Meme/Reaksi/Lucu/Cinta/Ulang Tahun/Gaming/Lainnya)
-→ centang pernyataan hak → **Kirim untuk diperiksa**. Aplikasi
-memvalidasi pack (minimal 3 stiker, batas WhatsApp, maks 16 MB) lalu
-membuka email terisi otomatis ke **kira-lex@muse.ai** dengan lampiran
-ZIP pengiriman (`pack.zip` + `metadata.json`). Tanpa aplikasi email,
-share sheet umum dibuka dan pengguna mengirim file-nya ke alamat yang
-sama. Ini jalur review tahap awal yang gratis tanpa server/akun/token
-di APK — pack **tidak langsung terbit**.
+→ centang pernyataan hak → **Kirim untuk diperiksa**. Sejak v0.1.19
+kirimnya **satu ketuk upload** ke antrean review Supabase gratis milik
+pemilik: ZIP pengiriman (`pack.zip` + `metadata.json`, maks 16 MB,
+sudah divalidasi minimal 3 stiker + batas WhatsApp di aplikasi) masuk
+bucket storage privat `submissions` sebagai `<uuid>.zip`, lalu satu
+baris tercatat di tabel `submissions` dengan status `pending`.
+Pengguna tidak perlu akun/email. Di aplikasi hanya ada publishable
+key (memang untuk klien); RLS + policy storage hanya mengizinkan anon
+INSERT status pending, tidak ada baca publik, dan secret/service key
+tidak ada di aplikasi serta tidak diminta lewat chat. Tombol kecil
+**Lewat email** tetap ada sebagai cadangan (email terisi otomatis ke
+**kira-lex@muse.ai** dengan lampiran ZIP yang sama). Pack **tidak
+langsung terbit**.
 
 Alur review (manual, sebelum push):
 
-1. Unduh lampiran ZIP dari email. Periksa isinya sendiri: gambar dan
-   suara tiap stiker, nama pack/kreator, kategori.
+1. Buka dashboard Supabase pemilik project: **Table Editor →
+   submissions**, saring `status = pending`. Untuk baris yang mau
+   diperiksa, buka **Storage → bucket submissions**, unduh file sesuai
+   `storage_path` baris itu (kiriman email: unduh lampiran ZIP-nya).
+   Periksa isinya sendiri: gambar dan suara tiap stiker, nama
+   pack/kreator, kategori.
 2. Tolak bila: karya orang lain tanpa hak (meme wajah/karakter/merek
    terkenal yang bukan buatan pengirim), konten menyinggung/berbahaya,
    spam, atau nama kreator meniru orang lain. Pengirim sudah mencentang
@@ -60,7 +70,9 @@ Alur review (manual, sebelum push):
    menulis entri katalog lengkap dengan field `creator` (tampil di
    Jelajahi sebagai "oleh <kreator>") + preview `.b64`.
 4. Push file teks yang berubah ke `main`. Pack muncul di Jelajahi
-   semua pengguna tanpa update aplikasi.
+   semua pengguna tanpa update aplikasi. Lalu ubah status baris
+   kirimannya di dashboard jadi `approved` (atau `rejected` bila
+   ditolak) supaya antrean pending tetap bersih.
 
 Takedown: pemilik karya / orang yang keberatan email ke
 **kira-lex@muse.ai** menyebut nama pack + kreatornya. Pack yang
@@ -68,11 +80,14 @@ terbukti bermasalah dihapus dari `catalog.json` + `packs/` +
 `previews/` lalu di-push; pack yang sudah didownload pengguna tidak
 bisa ditarik dari HP mereka, tapi berhenti tampil untuk download baru.
 
-Batas jujur tahap ini: review manual lewat email (tidak instan, antre
-bila ramai). Upload langsung satu ketuk + trending/favorit butuh
-server/database gratis (mis. Supabase) yang akunnya dibuat pemilik
-sekali, plus moderasi yang lebih serius — tahap berikutnya bila
-pengguna dan kiriman sudah ramai.
+Batas jujur tahap ini: review tetap manual (tidak instan, antre bila
+ramai). Supabase gratis: storage 1 GB untuk antrean kiriman (file
+pending yang sudah diproses sebaiknya dihapus dari bucket berkala),
+dan proyek gratis bisa **pause bila sekitar seminggu tanpa aktivitas**
+— buka dashboard-nya untuk mengaktifkan lagi; selama pause, upload
+dari aplikasi gagal dengan pesan coba lagi/email cadangan. Trending/
+favorit/jumlah download butuh database + moderasi lebih serius —
+tahap berikutnya bila pengguna dan kiriman sudah ramai.
 
 ## Cara update katalog
 
@@ -91,8 +106,9 @@ pengguna dan kiriman sudah ramai.
 
 ## Batas yang dijaga aplikasi
 
-- Internet hanya dipakai saat menu Jelajahi dibuka; membuat stiker
-  tetap offline. Izin: `INTERNET` + `RECORD_AUDIO` saja.
+- Internet hanya dipakai saat menu Jelajahi dibuka dan saat pengguna
+  menekan Kirim di form Bagikan ke katalog; membuat stiker tetap
+  offline. Izin: `INTERNET` + `RECORD_AUDIO` saja.
 - Urutan sumber: katalog online → cache katalog terakhir → pesan gagal
   jelas + tombol Coba lagi. Tidak ada katalog bawaan di APK.
 - Unduhan dibatasi: katalog ≤512 KB, pack ≤16 MB hasil decode,

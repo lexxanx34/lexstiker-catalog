@@ -2,12 +2,22 @@
 """Terima pack pengguna untuk katalog LexStiker (sisi review).
 
 Pengguna membagikan pack dari aplikasi (Kelola pack -> Bagikan ke
-katalog); aplikasi mengirim ZIP pengiriman berisi pack.zip +
-metadata.json lewat email ke kira-lex@muse.ai. Pack TIDAK langsung
-terbit: pemeriksa membaca isi/hak/konten dulu, lalu menjalankan script
-ini untuk memvalidasi dan menambahkannya ke katalog lokal
-(catalog.json + packs/<id>.zip.b64 + previews/<id>/*.b64, lengkap
-dengan nama kreator), siap di-push ke repo GitHub katalog.
+katalog); sejak v0.1.19 ZIP pengiriman (pack.zip + metadata.json)
+diupload satu ketuk ke antrean review Supabase gratis: bucket storage
+privat "submissions" (file <uuid>.zip) + tabel submissions status
+"pending" (pack_name/creator/category/storage_path). Email ke
+kira-lex@muse.ai tetap jalur cadangan dengan ZIP yang sama.
+
+Ambil kiriman dari dashboard Supabase pemilik project: Table Editor ->
+submissions saring status=pending, lalu Storage -> bucket submissions
+-> unduh file storage_path baris itu. Pack TIDAK langsung terbit:
+pemeriksa membaca isi/hak/konten dulu, menjalankan script ini untuk
+memvalidasi dan menambahkannya ke katalog lokal (catalog.json +
+packs/<id>.zip.b64 + previews/<id>/*.b64, lengkap dengan nama
+kreator), siap di-push ke repo GitHub katalog. Sesudah diterbitkan/
+ditolak, ubah status barisnya jadi approved/rejected di dashboard
+supaya antrean bersih. Secret/service key tidak ada di aplikasi dan
+tidak diminta lewat chat; akses dashboard hanya lewat akun pemilik.
 
 Pakai:
   python3 tools/terima_pack.py kiriman.zip              # validasi + tambah
@@ -503,7 +513,7 @@ def self_test():
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    ap.add_argument("kiriman", nargs="?", help="ZIP pengiriman dari email")
+    ap.add_argument("kiriman", nargs="?", help="ZIP pengiriman dari Supabase/email")
     ap.add_argument("--check", action="store_true",
                     help="validasi saja, jangan ubah katalog")
     ap.add_argument("--id", help="id katalog manual (default dari nama pack)")
