@@ -99,16 +99,35 @@ pengguna dan kiriman sudah ramai.
 
 ## Pack kreator dengan izin tertulis
 
-- **KATA MARAH 2026** (`kata-marah-2026`, kategori Meme, 9 stiker
-  diam tanpa suara) karya kreator **gusnaa**. Izin tertulis didapat
-  pemilik via WhatsApp pada 2027-01-01: kreator mengizinkan pack-nya
-  (termasuk pack lain miliknya, ditambah bertahap hanya bila dipilih
-  pemilik) tampil di katalog LexStiker asal memakai
-  watermark/kredit kreator untuk hak cipta, dengan nama watermark
-  sesuai nama Sticker.ly-nya, "gusnaa". Watermark "gusnaa" ditempel
-  kecil terbaca di pojok kanan bawah tiap stiker; entri katalog dan
-  `pack.json` mencantumkan `creator: "gusnaa"`. Bila kreator berubah
-  pikiran, pack dihapus dari katalog (takedown pack pilihan di atas).
+- Pack karya kreator **gusnaa** (profil publik
+  https://sticker.ly/user/gusnaa): **KATA MARAH 2026**
+  (`kata-marah-2026`), **STIKER ANOMALI #3** (`stiker-anomali-3`),
+  **ANOMALI KATA PLENGER** (`anomali-kata-plenger`),
+  **KATA - KATA VIRAL 2026** (`kata-kata-viral-2026`),
+  **KATA BUCIN LUCU** (`kata-bucin-lucu`),
+  **KUCING LUCU VIRAL** (`kucing-lucu-viral`), dan
+  **ANOMALI MEME RANDOM** (`anomali-meme-random`). Semua tanpa suara.
+  Empat pack lain karya gusnaa — **GIF KUCING LUCU**
+  (`gif-kucing-lucu`, bergerak), **GIF KUCING VIRAL**
+  (`gif-kucing-viral`, bergerak), **HAPPY NEW YEAR 2027**
+  (`happy-new-year-2027`), dan **HARI NATAL** (`hari-natal`) —
+  file-nya sudah disiapkan lokal tetapi **belum masuk
+  `catalog.json`**: ukuran `.b64`-nya melebihi batas snapshot
+  GitHub (210.919 byte/file), jadi menunggu hosting file besar.
+  Izin tertulis didapat pemilik via WhatsApp pada 2027-01-01: kreator
+  mengizinkan pack-nya (termasuk pack lain miliknya) tampil di
+  katalog LexStiker asal memakai watermark/kredit kreator untuk hak
+  cipta, dengan nama sesuai nama Sticker.ly-nya, "gusnaa". Sesuai
+  keputusan pemilik, stiker ditampilkan bersih tanpa watermark
+  visual; syarat kreator dipenuhi lewat kredit kreator yang jelas:
+  nama kreator "gusnaa" tampil di katalog (`creator: "gusnaa"`) dan
+  di deskripsi pack, serta `pack.json` mencantumkan
+  `creator: "gusnaa"` dan `publisher: "gusnaa"`. Pack foto
+  anak/bayi milik kreator sengaja tidak diambil. Beberapa stiker
+  individual yang tidak aman (mis. gestur jari tengah, karakter
+  berhak cipta, wajah orang) dikeluarkan dari pack-nya. Bila
+  kreator berubah pikiran, pack dihapus dari katalog (takedown pack
+  pilihan di atas).
 
 ## Cara update katalog
 

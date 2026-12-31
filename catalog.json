@@ -1,202 +1,442 @@
 {
-  "app": "LexStiker",
-  "format": 2,
-  "packs": [
-    {
-      "id": "malam-kota",
-      "name": "Malam Kota",
-      "category": "Malam",
-      "description": "Bulan, skyline, dan bintang monokrom buat obrolan malam. Sebagian stiker bersuara nada lembut.",
-      "animated": false,
-      "stickerCount": 6,
-      "soundCount": 6,
-      "sizeBytes": 59112,
-      "zip": "packs/malam-kota.zip.b64",
-      "previews": [
-        "previews/malam-kota/stiker_01.webp.b64",
-        "previews/malam-kota/stiker_02.webp.b64",
-        "previews/malam-kota/stiker_03.webp.b64",
-        "previews/malam-kota/stiker_04.webp.b64",
-        "previews/malam-kota/stiker_05.webp.b64",
-        "previews/malam-kota/stiker_06.webp.b64"
-      ],
-      "previewSounds": [
-        "previews/malam-kota/suara_01.opus.b64",
-        "previews/malam-kota/suara_02.opus.b64",
-        "previews/malam-kota/suara_03.opus.b64",
-        "previews/malam-kota/suara_04.opus.b64",
-        "previews/malam-kota/suara_05.opus.b64",
-        "previews/malam-kota/suara_06.opus.b64"
-      ]
-    },
-    {
-      "id": "halo-lex",
-      "name": "Halo Lex",
-      "category": "Sapaan",
-      "description": "Sapaan singkat monokrom: halo, makasih, sampai jumpa. Bersuara nada cerah.",
-      "animated": false,
-      "stickerCount": 6,
-      "soundCount": 6,
-      "sizeBytes": 49989,
-      "zip": "packs/halo-lex.zip.b64",
-      "previews": [
-        "previews/halo-lex/stiker_01.webp.b64",
-        "previews/halo-lex/stiker_02.webp.b64",
-        "previews/halo-lex/stiker_03.webp.b64",
-        "previews/halo-lex/stiker_04.webp.b64",
-        "previews/halo-lex/stiker_05.webp.b64",
-        "previews/halo-lex/stiker_06.webp.b64"
-      ],
-      "previewSounds": [
-        "previews/halo-lex/suara_01.opus.b64",
-        "previews/halo-lex/suara_02.opus.b64",
-        "previews/halo-lex/suara_03.opus.b64",
-        "previews/halo-lex/suara_04.opus.b64",
-        "previews/halo-lex/suara_05.opus.b64",
-        "previews/halo-lex/suara_06.opus.b64"
-      ]
-    },
-    {
-      "id": "reaksi-monokrom",
-      "name": "Reaksi Monokrom",
-      "category": "Reaksi",
-      "description": "Reaksi chat sehari-hari, tegas hitam-perak-violet. Ketuk di WhatsApp buat dengar suaranya.",
-      "animated": false,
-      "stickerCount": 8,
-      "soundCount": 8,
-      "sizeBytes": 66872,
-      "zip": "packs/reaksi-monokrom.zip.b64",
-      "previews": [
-        "previews/reaksi-monokrom/stiker_01.webp.b64",
-        "previews/reaksi-monokrom/stiker_02.webp.b64",
-        "previews/reaksi-monokrom/stiker_03.webp.b64",
-        "previews/reaksi-monokrom/stiker_04.webp.b64",
-        "previews/reaksi-monokrom/stiker_05.webp.b64",
-        "previews/reaksi-monokrom/stiker_06.webp.b64",
-        "previews/reaksi-monokrom/stiker_07.webp.b64",
-        "previews/reaksi-monokrom/stiker_08.webp.b64"
-      ],
-      "previewSounds": [
-        "previews/reaksi-monokrom/suara_01.opus.b64",
-        "previews/reaksi-monokrom/suara_02.opus.b64",
-        "previews/reaksi-monokrom/suara_03.opus.b64",
-        "previews/reaksi-monokrom/suara_04.opus.b64",
-        "previews/reaksi-monokrom/suara_05.opus.b64",
-        "previews/reaksi-monokrom/suara_06.opus.b64",
-        "previews/reaksi-monokrom/suara_07.opus.b64",
-        "previews/reaksi-monokrom/suara_08.opus.b64"
-      ]
-    },
-    {
-      "id": "semangat-pagi",
-      "name": "Semangat Pagi",
-      "category": "Semangat",
-      "description": "Buat mulai hari dan lanjut kerja: semangat, fokus, bisa. Nada naik yang membangkitkan.",
-      "animated": false,
-      "stickerCount": 6,
-      "soundCount": 6,
-      "sizeBytes": 58251,
-      "zip": "packs/semangat-pagi.zip.b64",
-      "previews": [
-        "previews/semangat-pagi/stiker_01.webp.b64",
-        "previews/semangat-pagi/stiker_02.webp.b64",
-        "previews/semangat-pagi/stiker_03.webp.b64",
-        "previews/semangat-pagi/stiker_04.webp.b64",
-        "previews/semangat-pagi/stiker_05.webp.b64",
-        "previews/semangat-pagi/stiker_06.webp.b64"
-      ],
-      "previewSounds": [
-        "previews/semangat-pagi/suara_01.opus.b64",
-        "previews/semangat-pagi/suara_02.opus.b64",
-        "previews/semangat-pagi/suara_03.opus.b64",
-        "previews/semangat-pagi/suara_04.opus.b64",
-        "previews/semangat-pagi/suara_05.opus.b64",
-        "previews/semangat-pagi/suara_06.opus.b64"
-      ]
-    },
-    {
-      "id": "lucu-aman",
-      "name": "Lucu Aman",
-      "category": "Lucu",
-      "description": "Lelucon ringan yang aman buat semua grup: laper, sinyal hilang, baterai tipis.",
-      "animated": false,
-      "stickerCount": 6,
-      "soundCount": 6,
-      "sizeBytes": 52048,
-      "zip": "packs/lucu-aman.zip.b64",
-      "previews": [
-        "previews/lucu-aman/stiker_01.webp.b64",
-        "previews/lucu-aman/stiker_02.webp.b64",
-        "previews/lucu-aman/stiker_03.webp.b64",
-        "previews/lucu-aman/stiker_04.webp.b64",
-        "previews/lucu-aman/stiker_05.webp.b64",
-        "previews/lucu-aman/stiker_06.webp.b64"
-      ],
-      "previewSounds": [
-        "previews/lucu-aman/suara_01.opus.b64",
-        "previews/lucu-aman/suara_02.opus.b64",
-        "previews/lucu-aman/suara_03.opus.b64",
-        "previews/lucu-aman/suara_04.opus.b64",
-        "previews/lucu-aman/suara_05.opus.b64",
-        "previews/lucu-aman/suara_06.opus.b64"
-      ]
-    },
-    {
-      "id": "bergerak-violet",
-      "name": "Bergerak Violet",
-      "category": "Bergerak",
-      "description": "Stiker bergerak monokrom-violet: bintang memantul, bar suara berdenyut, gerhana bulan. Bersuara.",
-      "animated": true,
-      "stickerCount": 4,
-      "soundCount": 4,
-      "sizeBytes": 134718,
-      "zip": "packs/bergerak-violet.zip.b64",
-      "previews": [
-        "previews/bergerak-violet/stiker_01.webp.b64",
-        "previews/bergerak-violet/stiker_02.webp.b64",
-        "previews/bergerak-violet/stiker_03.webp.b64",
-        "previews/bergerak-violet/stiker_04.webp.b64"
-      ],
-      "previewSounds": [
-        "previews/bergerak-violet/suara_01.opus.b64",
-        "previews/bergerak-violet/suara_02.opus.b64",
-        "previews/bergerak-violet/suara_03.opus.b64",
-        "previews/bergerak-violet/suara_04.opus.b64"
-      ]
-    },
-    {
-      "id": "kata-marah-2026",
-      "name": "KATA MARAH 2026",
-      "creator": "gusnaa",
-      "category": "Meme",
-      "description": "Pack meme teks ngambek karya gusnaa, ditampilkan dengan izin kreatornya dan watermark gusnaa di tiap stiker. Pack diam, tanpa suara.",
-      "animated": false,
-      "stickerCount": 9,
-      "soundCount": 0,
-      "sizeBytes": 135955,
-      "zip": "packs/kata-marah-2026.zip.b64",
-      "previews": [
-        "previews/kata-marah-2026/stiker_01.webp.b64",
-        "previews/kata-marah-2026/stiker_02.webp.b64",
-        "previews/kata-marah-2026/stiker_03.webp.b64",
-        "previews/kata-marah-2026/stiker_04.webp.b64",
-        "previews/kata-marah-2026/stiker_05.webp.b64",
-        "previews/kata-marah-2026/stiker_06.webp.b64",
-        "previews/kata-marah-2026/stiker_07.webp.b64",
-        "previews/kata-marah-2026/stiker_08.webp.b64",
-        "previews/kata-marah-2026/stiker_09.webp.b64"
-      ],
-      "previewSounds": [
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null,
-        null
-      ]
-    }
-  ]
+ "app": "LexStiker",
+ "format": 2,
+ "packs": [
+  {
+   "id": "malam-kota",
+   "name": "Malam Kota",
+   "category": "Malam",
+   "description": "Bulan, skyline, dan bintang monokrom buat obrolan malam. Sebagian stiker bersuara nada lembut.",
+   "animated": false,
+   "stickerCount": 6,
+   "soundCount": 6,
+   "sizeBytes": 59112,
+   "zip": "packs/malam-kota.zip.b64",
+   "previews": [
+    "previews/malam-kota/stiker_01.webp.b64",
+    "previews/malam-kota/stiker_02.webp.b64",
+    "previews/malam-kota/stiker_03.webp.b64",
+    "previews/malam-kota/stiker_04.webp.b64",
+    "previews/malam-kota/stiker_05.webp.b64",
+    "previews/malam-kota/stiker_06.webp.b64"
+   ],
+   "previewSounds": [
+    "previews/malam-kota/suara_01.opus.b64",
+    "previews/malam-kota/suara_02.opus.b64",
+    "previews/malam-kota/suara_03.opus.b64",
+    "previews/malam-kota/suara_04.opus.b64",
+    "previews/malam-kota/suara_05.opus.b64",
+    "previews/malam-kota/suara_06.opus.b64"
+   ]
+  },
+  {
+   "id": "halo-lex",
+   "name": "Halo Lex",
+   "category": "Sapaan",
+   "description": "Sapaan singkat monokrom: halo, makasih, sampai jumpa. Bersuara nada cerah.",
+   "animated": false,
+   "stickerCount": 6,
+   "soundCount": 6,
+   "sizeBytes": 49989,
+   "zip": "packs/halo-lex.zip.b64",
+   "previews": [
+    "previews/halo-lex/stiker_01.webp.b64",
+    "previews/halo-lex/stiker_02.webp.b64",
+    "previews/halo-lex/stiker_03.webp.b64",
+    "previews/halo-lex/stiker_04.webp.b64",
+    "previews/halo-lex/stiker_05.webp.b64",
+    "previews/halo-lex/stiker_06.webp.b64"
+   ],
+   "previewSounds": [
+    "previews/halo-lex/suara_01.opus.b64",
+    "previews/halo-lex/suara_02.opus.b64",
+    "previews/halo-lex/suara_03.opus.b64",
+    "previews/halo-lex/suara_04.opus.b64",
+    "previews/halo-lex/suara_05.opus.b64",
+    "previews/halo-lex/suara_06.opus.b64"
+   ]
+  },
+  {
+   "id": "reaksi-monokrom",
+   "name": "Reaksi Monokrom",
+   "category": "Reaksi",
+   "description": "Reaksi chat sehari-hari, tegas hitam-perak-violet. Ketuk di WhatsApp buat dengar suaranya.",
+   "animated": false,
+   "stickerCount": 8,
+   "soundCount": 8,
+   "sizeBytes": 66872,
+   "zip": "packs/reaksi-monokrom.zip.b64",
+   "previews": [
+    "previews/reaksi-monokrom/stiker_01.webp.b64",
+    "previews/reaksi-monokrom/stiker_02.webp.b64",
+    "previews/reaksi-monokrom/stiker_03.webp.b64",
+    "previews/reaksi-monokrom/stiker_04.webp.b64",
+    "previews/reaksi-monokrom/stiker_05.webp.b64",
+    "previews/reaksi-monokrom/stiker_06.webp.b64",
+    "previews/reaksi-monokrom/stiker_07.webp.b64",
+    "previews/reaksi-monokrom/stiker_08.webp.b64"
+   ],
+   "previewSounds": [
+    "previews/reaksi-monokrom/suara_01.opus.b64",
+    "previews/reaksi-monokrom/suara_02.opus.b64",
+    "previews/reaksi-monokrom/suara_03.opus.b64",
+    "previews/reaksi-monokrom/suara_04.opus.b64",
+    "previews/reaksi-monokrom/suara_05.opus.b64",
+    "previews/reaksi-monokrom/suara_06.opus.b64",
+    "previews/reaksi-monokrom/suara_07.opus.b64",
+    "previews/reaksi-monokrom/suara_08.opus.b64"
+   ]
+  },
+  {
+   "id": "semangat-pagi",
+   "name": "Semangat Pagi",
+   "category": "Semangat",
+   "description": "Buat mulai hari dan lanjut kerja: semangat, fokus, bisa. Nada naik yang membangkitkan.",
+   "animated": false,
+   "stickerCount": 6,
+   "soundCount": 6,
+   "sizeBytes": 58251,
+   "zip": "packs/semangat-pagi.zip.b64",
+   "previews": [
+    "previews/semangat-pagi/stiker_01.webp.b64",
+    "previews/semangat-pagi/stiker_02.webp.b64",
+    "previews/semangat-pagi/stiker_03.webp.b64",
+    "previews/semangat-pagi/stiker_04.webp.b64",
+    "previews/semangat-pagi/stiker_05.webp.b64",
+    "previews/semangat-pagi/stiker_06.webp.b64"
+   ],
+   "previewSounds": [
+    "previews/semangat-pagi/suara_01.opus.b64",
+    "previews/semangat-pagi/suara_02.opus.b64",
+    "previews/semangat-pagi/suara_03.opus.b64",
+    "previews/semangat-pagi/suara_04.opus.b64",
+    "previews/semangat-pagi/suara_05.opus.b64",
+    "previews/semangat-pagi/suara_06.opus.b64"
+   ]
+  },
+  {
+   "id": "lucu-aman",
+   "name": "Lucu Aman",
+   "category": "Lucu",
+   "description": "Lelucon ringan yang aman buat semua grup: laper, sinyal hilang, baterai tipis.",
+   "animated": false,
+   "stickerCount": 6,
+   "soundCount": 6,
+   "sizeBytes": 52048,
+   "zip": "packs/lucu-aman.zip.b64",
+   "previews": [
+    "previews/lucu-aman/stiker_01.webp.b64",
+    "previews/lucu-aman/stiker_02.webp.b64",
+    "previews/lucu-aman/stiker_03.webp.b64",
+    "previews/lucu-aman/stiker_04.webp.b64",
+    "previews/lucu-aman/stiker_05.webp.b64",
+    "previews/lucu-aman/stiker_06.webp.b64"
+   ],
+   "previewSounds": [
+    "previews/lucu-aman/suara_01.opus.b64",
+    "previews/lucu-aman/suara_02.opus.b64",
+    "previews/lucu-aman/suara_03.opus.b64",
+    "previews/lucu-aman/suara_04.opus.b64",
+    "previews/lucu-aman/suara_05.opus.b64",
+    "previews/lucu-aman/suara_06.opus.b64"
+   ]
+  },
+  {
+   "id": "bergerak-violet",
+   "name": "Bergerak Violet",
+   "category": "Bergerak",
+   "description": "Stiker bergerak monokrom-violet: bintang memantul, bar suara berdenyut, gerhana bulan. Bersuara.",
+   "animated": true,
+   "stickerCount": 4,
+   "soundCount": 4,
+   "sizeBytes": 134718,
+   "zip": "packs/bergerak-violet.zip.b64",
+   "previews": [
+    "previews/bergerak-violet/stiker_01.webp.b64",
+    "previews/bergerak-violet/stiker_02.webp.b64",
+    "previews/bergerak-violet/stiker_03.webp.b64",
+    "previews/bergerak-violet/stiker_04.webp.b64"
+   ],
+   "previewSounds": [
+    "previews/bergerak-violet/suara_01.opus.b64",
+    "previews/bergerak-violet/suara_02.opus.b64",
+    "previews/bergerak-violet/suara_03.opus.b64",
+    "previews/bergerak-violet/suara_04.opus.b64"
+   ]
+  },
+  {
+   "id": "kata-marah-2026",
+   "name": "KATA MARAH 2026",
+   "creator": "gusnaa",
+   "category": "Meme",
+   "description": "Pack meme teks ngambek karya gusnaa, ditampilkan dengan izin kreatornya; kredit kreator gusnaa di katalog dan publisher pack. Pack diam, tanpa suara.",
+   "animated": false,
+   "stickerCount": 9,
+   "soundCount": 0,
+   "sizeBytes": 109393,
+   "zip": "packs/kata-marah-2026.zip.b64",
+   "previews": [
+    "previews/kata-marah-2026/stiker_01.webp.b64",
+    "previews/kata-marah-2026/stiker_02.webp.b64",
+    "previews/kata-marah-2026/stiker_03.webp.b64",
+    "previews/kata-marah-2026/stiker_04.webp.b64",
+    "previews/kata-marah-2026/stiker_05.webp.b64",
+    "previews/kata-marah-2026/stiker_06.webp.b64",
+    "previews/kata-marah-2026/stiker_07.webp.b64",
+    "previews/kata-marah-2026/stiker_08.webp.b64",
+    "previews/kata-marah-2026/stiker_09.webp.b64"
+   ],
+   "previewSounds": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "id": "stiker-anomali-3",
+   "name": "STIKER ANOMALI #3",
+   "creator": "gusnaa",
+   "category": "Meme",
+   "description": "Meme teks anomali karya gusnaa: nyeri heart, ga mut, prank. Ditampilkan dengan izin kreatornya. Pack diam, tanpa suara.",
+   "animated": false,
+   "stickerCount": 10,
+   "soundCount": 0,
+   "sizeBytes": 113199,
+   "zip": "packs/stiker-anomali-3.zip.b64",
+   "previews": [
+    "previews/stiker-anomali-3/stiker_01.webp.b64",
+    "previews/stiker-anomali-3/stiker_02.webp.b64",
+    "previews/stiker-anomali-3/stiker_03.webp.b64",
+    "previews/stiker-anomali-3/stiker_04.webp.b64",
+    "previews/stiker-anomali-3/stiker_05.webp.b64",
+    "previews/stiker-anomali-3/stiker_06.webp.b64",
+    "previews/stiker-anomali-3/stiker_07.webp.b64",
+    "previews/stiker-anomali-3/stiker_08.webp.b64",
+    "previews/stiker-anomali-3/stiker_09.webp.b64",
+    "previews/stiker-anomali-3/stiker_10.webp.b64"
+   ],
+   "previewSounds": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "id": "anomali-kata-plenger",
+   "name": "ANOMALI KATA PLENGER",
+   "creator": "gusnaa",
+   "category": "Meme",
+   "description": "Meme teks plenger karya gusnaa buat reaksi chat sehari-hari. Ditampilkan dengan izin kreatornya. Pack diam, tanpa suara.",
+   "animated": false,
+   "stickerCount": 11,
+   "soundCount": 0,
+   "sizeBytes": 141486,
+   "zip": "packs/anomali-kata-plenger.zip.b64",
+   "previews": [
+    "previews/anomali-kata-plenger/stiker_01.webp.b64",
+    "previews/anomali-kata-plenger/stiker_02.webp.b64",
+    "previews/anomali-kata-plenger/stiker_03.webp.b64",
+    "previews/anomali-kata-plenger/stiker_04.webp.b64",
+    "previews/anomali-kata-plenger/stiker_05.webp.b64",
+    "previews/anomali-kata-plenger/stiker_06.webp.b64",
+    "previews/anomali-kata-plenger/stiker_07.webp.b64",
+    "previews/anomali-kata-plenger/stiker_08.webp.b64",
+    "previews/anomali-kata-plenger/stiker_09.webp.b64",
+    "previews/anomali-kata-plenger/stiker_10.webp.b64",
+    "previews/anomali-kata-plenger/stiker_11.webp.b64"
+   ],
+   "previewSounds": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "id": "kata-kata-viral-2026",
+   "name": "KATA - KATA VIRAL 2026",
+   "creator": "gusnaa",
+   "category": "Meme",
+   "description": "Kata-kata meme viral karya gusnaa: caper, les go bebeh, nais ingfo. Ditampilkan dengan izin kreatornya. Pack diam, tanpa suara.",
+   "animated": false,
+   "stickerCount": 13,
+   "soundCount": 0,
+   "sizeBytes": 134060,
+   "zip": "packs/kata-kata-viral-2026.zip.b64",
+   "previews": [
+    "previews/kata-kata-viral-2026/stiker_01.webp.b64",
+    "previews/kata-kata-viral-2026/stiker_02.webp.b64",
+    "previews/kata-kata-viral-2026/stiker_03.webp.b64",
+    "previews/kata-kata-viral-2026/stiker_04.webp.b64",
+    "previews/kata-kata-viral-2026/stiker_05.webp.b64",
+    "previews/kata-kata-viral-2026/stiker_06.webp.b64",
+    "previews/kata-kata-viral-2026/stiker_07.webp.b64",
+    "previews/kata-kata-viral-2026/stiker_08.webp.b64",
+    "previews/kata-kata-viral-2026/stiker_09.webp.b64",
+    "previews/kata-kata-viral-2026/stiker_10.webp.b64",
+    "previews/kata-kata-viral-2026/stiker_11.webp.b64",
+    "previews/kata-kata-viral-2026/stiker_12.webp.b64",
+    "previews/kata-kata-viral-2026/stiker_13.webp.b64"
+   ],
+   "previewSounds": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "id": "kata-bucin-lucu",
+   "name": "KATA BUCIN LUCU",
+   "creator": "gusnaa",
+   "category": "Cinta",
+   "description": "Kata bucin lucu karya gusnaa buat pacar dan gebetan. Ditampilkan dengan izin kreatornya. Pack diam, tanpa suara.",
+   "animated": false,
+   "stickerCount": 15,
+   "soundCount": 0,
+   "sizeBytes": 121459,
+   "zip": "packs/kata-bucin-lucu.zip.b64",
+   "previews": [
+    "previews/kata-bucin-lucu/stiker_01.webp.b64",
+    "previews/kata-bucin-lucu/stiker_02.webp.b64",
+    "previews/kata-bucin-lucu/stiker_03.webp.b64",
+    "previews/kata-bucin-lucu/stiker_04.webp.b64",
+    "previews/kata-bucin-lucu/stiker_05.webp.b64",
+    "previews/kata-bucin-lucu/stiker_06.webp.b64",
+    "previews/kata-bucin-lucu/stiker_07.webp.b64",
+    "previews/kata-bucin-lucu/stiker_08.webp.b64",
+    "previews/kata-bucin-lucu/stiker_09.webp.b64",
+    "previews/kata-bucin-lucu/stiker_10.webp.b64",
+    "previews/kata-bucin-lucu/stiker_11.webp.b64",
+    "previews/kata-bucin-lucu/stiker_12.webp.b64",
+    "previews/kata-bucin-lucu/stiker_13.webp.b64",
+    "previews/kata-bucin-lucu/stiker_14.webp.b64",
+    "previews/kata-bucin-lucu/stiker_15.webp.b64"
+   ],
+   "previewSounds": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "id": "kucing-lucu-viral",
+   "name": "KUCING LUCU VIRAL",
+   "creator": "gusnaa",
+   "category": "Lucu",
+   "description": "Foto kucing lucu karya gusnaa buat reaksi gemas. Ditampilkan dengan izin kreatornya. Pack diam, tanpa suara.",
+   "animated": false,
+   "stickerCount": 15,
+   "soundCount": 0,
+   "sizeBytes": 138775,
+   "zip": "packs/kucing-lucu-viral.zip.b64",
+   "previews": [
+    "previews/kucing-lucu-viral/stiker_01.webp.b64",
+    "previews/kucing-lucu-viral/stiker_02.webp.b64",
+    "previews/kucing-lucu-viral/stiker_03.webp.b64",
+    "previews/kucing-lucu-viral/stiker_04.webp.b64",
+    "previews/kucing-lucu-viral/stiker_05.webp.b64",
+    "previews/kucing-lucu-viral/stiker_06.webp.b64",
+    "previews/kucing-lucu-viral/stiker_07.webp.b64",
+    "previews/kucing-lucu-viral/stiker_08.webp.b64",
+    "previews/kucing-lucu-viral/stiker_09.webp.b64",
+    "previews/kucing-lucu-viral/stiker_10.webp.b64",
+    "previews/kucing-lucu-viral/stiker_11.webp.b64",
+    "previews/kucing-lucu-viral/stiker_12.webp.b64",
+    "previews/kucing-lucu-viral/stiker_13.webp.b64",
+    "previews/kucing-lucu-viral/stiker_14.webp.b64",
+    "previews/kucing-lucu-viral/stiker_15.webp.b64"
+   ],
+   "previewSounds": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  },
+  {
+   "id": "anomali-meme-random",
+   "name": "ANOMALI MEME RANDOM",
+   "creator": "gusnaa",
+   "category": "Meme",
+   "description": "Meme pun makanan dan benda karya gusnaa: tuh tau, teri makasih, fak coy. Ditampilkan dengan izin kreatornya. Pack diam, tanpa suara.",
+   "animated": false,
+   "stickerCount": 8,
+   "soundCount": 0,
+   "sizeBytes": 127289,
+   "zip": "packs/anomali-meme-random.zip.b64",
+   "previews": [
+    "previews/anomali-meme-random/stiker_01.webp.b64",
+    "previews/anomali-meme-random/stiker_02.webp.b64",
+    "previews/anomali-meme-random/stiker_03.webp.b64",
+    "previews/anomali-meme-random/stiker_04.webp.b64",
+    "previews/anomali-meme-random/stiker_05.webp.b64",
+    "previews/anomali-meme-random/stiker_06.webp.b64",
+    "previews/anomali-meme-random/stiker_07.webp.b64",
+    "previews/anomali-meme-random/stiker_08.webp.b64"
+   ],
+   "previewSounds": [
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null,
+    null
+   ]
+  }
+ ]
 }
