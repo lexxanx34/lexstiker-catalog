@@ -33,61 +33,69 @@ ukuran teks ±33% lebih besar dari binary-nya.
   digambar prosedural dan suara nada sintetis, jadi **original dan
   legal** (tanpa karakter/merek/karya orang lain).
 
-## Pack buatan pengguna (upload lewat aplikasi)
+## Pack buatan pengguna (upload langsung terbit)
 
 Katalog ini tumbuh dari pack buatan orang asli, bukan pack AI. Di
 aplikasi: buka pack → **Kelola pack → Bagikan ke katalog** → isi nama
 kreator + kategori (Meme/Reaksi/Lucu/Cinta/Ulang Tahun/Gaming/Lainnya)
-→ centang pernyataan hak → **Kirim untuk diperiksa**. Sejak v0.1.19
-kirimnya **satu ketuk upload** ke antrean review Supabase gratis milik
-pemilik: ZIP pengiriman (`pack.zip` + `metadata.json`, maks 16 MB,
-sudah divalidasi minimal 3 stiker + batas WhatsApp di aplikasi) masuk
-bucket storage privat `submissions` sebagai `<uuid>.zip`, lalu satu
-baris tercatat di tabel `submissions` dengan status `pending`.
-Pengguna tidak perlu akun/email. Di aplikasi hanya ada publishable
-key (memang untuk klien); RLS + policy storage hanya mengizinkan anon
-INSERT status pending, tidak ada baca publik, dan secret/service key
-tidak ada di aplikasi serta tidak diminta lewat chat. Tombol kecil
-**Lewat email** tetap ada sebagai cadangan (email terisi otomatis ke
-**kira-lex@muse.ai** dengan lampiran ZIP yang sama). Pack **tidak
-langsung terbit**.
+→ centang pernyataan hak → **Kirim & terbitkan**. Sejak v0.1.20 pack
+**langsung terbit** di Jelajahi semua pengguna tanpa pemeriksaan awal
+(keputusan pemilik: approve manual via dashboard terlalu ribet).
+ZIP pengiriman (`pack.zip` + `metadata.json`, maks 16 MB, sudah
+divalidasi minimal 3 stiker + batas WhatsApp di aplikasi pengirim)
+masuk bucket storage `submissions` sebagai `<uuid>.zip`, satu baris
+tercatat di tabel `submissions` status `pending`, dan pending langsung
+tampil berlabel "dari pengguna • oleh <kreator>". Pengguna tidak perlu
+akun/email. Di aplikasi hanya ada publishable key (memang untuk
+klien); secret/service key tidak ada di aplikasi dan tidak diminta
+lewat chat. Tombol kecil **Lewat email** tetap ada sebagai cadangan
+(email terisi otomatis ke **kira-lex@muse.ai** dengan lampiran ZIP
+yang sama; jalur email diterbitkan manual dengan
+`tools/terima_pack.py`).
 
-Alur review (manual, sebelum push):
+Syarat sekali jalan di Supabase pemilik (SQL Editor):
+`tools/supabase_auto_terbit.sql` membuka baca publik baris
+`pending`/`approved` + file bucket `submissions`. Insert anon tetap
+hanya status `pending`; update/delete tetap bukan untuk anon.
+Sebelum SQL itu dijalankan, aplikasi tetap menampilkan pack pilihan
+GitHub dan pesan halus bahwa pack pengguna belum bisa dimuat.
 
-1. Buka dashboard Supabase pemilik project: **Table Editor →
-   submissions**, saring `status = pending`. Untuk baris yang mau
-   diperiksa, buka **Storage → bucket submissions**, unduh file sesuai
-   `storage_path` baris itu (kiriman email: unduh lampiran ZIP-nya).
-   Periksa isinya sendiri: gambar dan suara tiap stiker, nama
-   pack/kreator, kategori.
-2. Tolak bila: karya orang lain tanpa hak (meme wajah/karakter/merek
-   terkenal yang bukan buatan pengirim), konten menyinggung/berbahaya,
-   spam, atau nama kreator meniru orang lain. Pengirim sudah mencentang
-   pernyataan hak di aplikasi, tapi itu bukan pengganti pemeriksaan.
-3. Validasi format + tambah ke katalog lokal:
-   `python3 tools/terima_pack.py kiriman.zip --check` dulu, lalu tanpa
-   `--check`. Script menolak yang tidak lolos batas WhatsApp dan
-   menulis entri katalog lengkap dengan field `creator` (tampil di
-   Jelajahi sebagai "oleh <kreator>") + preview `.b64`.
-4. Push file teks yang berubah ke `main`. Pack muncul di Jelajahi
-   semua pengguna tanpa update aplikasi. Lalu ubah status baris
-   kirimannya di dashboard jadi `approved` (atau `rejected` bila
-   ditolak) supaya antrean pending tetap bersih.
+Cara aplikasi menampilkannya (hemat kuota + aman):
 
-Takedown: pemilik karya / orang yang keberatan email ke
-**kira-lex@muse.ai** menyebut nama pack + kreatornya. Pack yang
-terbukti bermasalah dihapus dari `catalog.json` + `packs/` +
-`previews/` lalu di-push; pack yang sudah didownload pengguna tidak
-bisa ditarik dari HP mereka, tapi berhenti tampil untuk download baru.
+- Daftar Jelajahi hanya mengunduh metadata: `catalog.json` pack
+  pilihan + daftar kiriman Supabase (terbaru di depan, maks 100,
+  dedupe terhadap pack pilihan). ZIP kiriman **baru diunduh saat
+  detail pack dibuka**, lalu divalidasi ketat sebelum preview/pasang
+  (ZIP luar persis `pack.zip` + `metadata.json` berhak, traversal/
+  duplikat/file asing ditolak, batas WhatsApp penuh). Kiriman rusak
+  tampil pesan sederhana, tidak menjatuhkan aplikasi.
+- Gagal satu sumber (GitHub/Supabase) tidak menjatuhkan yang lain;
+  cache metadata terakhir dipakai bila jaringan putus.
 
-Batas jujur tahap ini: review tetap manual (tidak instan, antre bila
-ramai). Supabase gratis: storage 1 GB untuk antrean kiriman (file
-pending yang sudah diproses sebaiknya dihapus dari bucket berkala),
-dan proyek gratis bisa **pause bila sekitar seminggu tanpa aktivitas**
-— buka dashboard-nya untuk mengaktifkan lagi; selama pause, upload
-dari aplikasi gagal dengan pesan coba lagi/email cadangan. Trending/
-favorit/jumlah download butuh database + moderasi lebih serius —
-tahap berikutnya bila pengguna dan kiriman sudah ramai.
+Risiko auto-terbit (jujur): spam, pack comotan, atau konten
+bermasalah bisa tampil sebelum ada yang sadar. Mitigasinya:
+pernyataan hak wajib dicentang pengirim, teks tanggung jawab kreator
+di form + detail pack, tombol **Laporkan pack ini** di detail pack
+pengguna (email ke **kira-lex@muse.ai** berisi nama pack/kreator/id
+kiriman), dan takedown cepat di bawah. Pack yang sudah didownload
+pengguna tidak bisa ditarik dari HP mereka, tapi berhenti tampil
+untuk download baru.
+
+Takedown (pemilik, dari dashboard Supabase): **Table Editor →
+submissions**, cari baris pack-nya (nama/kreator/id dari laporan),
+ubah `status` jadi `rejected`, simpan. Pack langsung hilang dari
+Jelajahi pada muatan berikutnya (aplikasi juga menyembunyikan
+`rejected` walau server mengembalikannya). File ZIP-nya boleh dihapus
+dari **Storage → submissions** sekalian. Untuk pack pilihan GitHub:
+hapus entri `catalog.json` + `packs/` + `previews/` lalu push.
+
+Batas gratis Supabase: storage 1 GB untuk ZIP kiriman (hapus file
+pack rejected/sampah berkala), egress 5 GB/bulan, dan proyek gratis
+bisa **pause bila sekitar seminggu tanpa aktivitas** — buka
+dashboard-nya untuk mengaktifkan lagi; selama pause, pack pilihan
+GitHub tetap tampil dan upload gagal dengan pesan coba lagi/email
+cadangan. Trending/favorit/jumlah download tahap berikutnya bila
+pengguna dan kiriman sudah ramai.
 
 ## Cara update katalog
 
@@ -109,8 +117,10 @@ tahap berikutnya bila pengguna dan kiriman sudah ramai.
 - Internet hanya dipakai saat menu Jelajahi dibuka dan saat pengguna
   menekan Kirim di form Bagikan ke katalog; membuat stiker tetap
   offline. Izin: `INTERNET` + `RECORD_AUDIO` saja.
-- Urutan sumber: katalog online → cache katalog terakhir → pesan gagal
-  jelas + tombol Coba lagi. Tidak ada katalog bawaan di APK.
+- Urutan sumber: pack pilihan GitHub + kiriman pengguna Supabase
+  (masing-masing online → cache metadata terakhir; gagal satu sumber
+  tidak menjatuhkan yang lain; gagal dua-duanya = pesan jelas + tombol
+  Coba lagi). Tidak ada katalog bawaan di APK.
 - Unduhan dibatasi: katalog ≤512 KB, pack ≤16 MB hasil decode,
   preview ≤600 KB, suara preview ≤300 KB (teks `.b64` dibatasi
   sebanding sebelum decode), timeout 8/12 detik, https saja (redirect
