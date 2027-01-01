@@ -224,3 +224,8 @@ pengguna dan kiriman sudah ramai.
   diam terbit, kredit kreator rohayati_893, izin diminta pemilik
   bukti menyusul. Pack bocil, wajah nyata/idol, karakter berhak
   cipta jelas, dan brand dilewati.
+- **bro_sabro**: 16 pack siap lokal, **punya_cillcil**: 4 pack,
+  **270butterflies**: 20 pack, **april.chiwa**: 20 pack (pack
+  2O6LXW "who is this — meme" milik april.chiwa tidak dimasukkan
+  bila tidak aman). Semua kredit kreator masing-masing, izin
+  diminta pemilik bukti menyusul, kurasi aman sama.
