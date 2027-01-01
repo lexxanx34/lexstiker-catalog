@@ -220,3 +220,7 @@ pengguna dan kiriman sudah ramai.
   snapshot GitHub (210.919 byte/file), menunggu hosting file
   besar (mis. bucket publik Supabase) — aplikasi sudah mendukung
   URL https langsung untuk field `zip`.
+- **rohayati_893** (https://sticker.ly/user/rohayati_893): 20 pack
+  diam terbit, kredit kreator rohayati_893, izin diminta pemilik
+  bukti menyusul. Pack bocil, wajah nyata/idol, karakter berhak
+  cipta jelas, dan brand dilewati.
