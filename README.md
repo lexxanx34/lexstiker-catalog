@@ -207,3 +207,16 @@ pengguna dan kiriman sudah ramai.
 - ZIP hasil download divalidasi ketat sebelum jadi pack lokal
   (path traversal, file raksasa, format salah, dan batas WhatsApp
   ditolak dengan pesan bahasa awam).
+
+## Gelombang kreator 2027-01-01
+
+- **axenero** (https://sticker.ly/user/axenero): 19 pack diam
+  terbit di katalog dengan kredit kreator axenero di katalog dan
+  publisher pack, stiker bersih tanpa watermark visual. Izin
+  diminta pemilik, bukti screenshot menyusul. Pack foto anak,
+  wajah nyata/idol, politik, karakter berhak cipta jelas, dan
+  brand dilewati; stiker berisiko individual dikeluarkan. Pack
+  bergerak axenero ditunda: ukuran ZIP-nya melebihi batas file
+  snapshot GitHub (210.919 byte/file), menunggu hosting file
+  besar (mis. bucket publik Supabase) — aplikasi sudah mendukung
+  URL https langsung untuk field `zip`.
