@@ -229,3 +229,28 @@ pengguna dan kiriman sudah ramai.
   2O6LXW "who is this — meme" milik april.chiwa tidak dimasukkan
   bila tidak aman). Semua kredit kreator masing-masing, izin
   diminta pemilik bukti menyusul, kurasi aman sama.
+
+## Gelombang kreator 2027-01-02
+
+- **lumiivy_luna** (https://sticker.ly/user/lumiivy_luna): 0 pack
+  terbit. Satu-satunya pack-nya karakter game berhak cipta jelas
+  (Dandy's World) dengan watermark TikTok, jadi dilewati.
+- **ayrthonss_ofc** (https://sticker.ly/user/ayrthonss_ofc): 12 pack
+  terbit (hewan/meme umum; 1 bergerak), kredit kreator ayrthonss_ofc
+  di katalog dan publisher pack, stiker bersih tanpa watermark
+  visual. Pack anime/karakter berhak cipta, wajah nyata/idol,
+  politik, dan brand dilewati; stiker berisiko individual
+  (jari tengah, rokok, kata kasar, logo) dikeluarkan.
+- **sipaling.stiker** (https://sticker.ly/user/sipaling.stiker):
+  20 pack terbit (meme/kucing/kata Indonesia; 1 bergerak), kredit
+  kreator sipaling.stiker. Pack anak/bayi, wajah/idol, politik,
+  karakter berhak cipta jelas (SpongeBob dll), dan brand dilewati.
+- **02h01min** (https://sticker.ly/user/02h01min): 5 pack terbit
+  (hewan bergerak, monyet, academia, nubcat, shitpost 3D), kredit
+  kreator 02h01min. Pack Snoopy/Hello Kitty/SpongeBob/Friends,
+  wajah/idol, politik, dan pack berwatermark PicMix dilewati.
+
+Izin kreator gelombang ini dinyatakan aman oleh pemilik, bukti
+screenshot menyusul (belum terverifikasi di chat). Total katalog
+149 pack. Bila kreator berubah pikiran, pack dihapus dari katalog
+(takedown pack pilihan di atas).
